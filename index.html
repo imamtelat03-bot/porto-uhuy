@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imam Wafi Li Barri | Portfolio</title>
+  <meta name="description" content="Portfolio Imam Wafi Li Barri, mahasiswa Sistem Informasi.">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-bs-theme",t)}catch(e){}</script>
+  <!-- Bootstrap 5, Bootstrap Icons, Google Font -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<!-- Loader pembuka -->
+<div id="loader" aria-hidden="true">
+  <i class="fl f1 bi bi-filetype-html"></i><i class="fl f2 bi bi-filetype-css"></i><i class="fl f3 bi bi-filetype-js"></i><i class="fl f4 bi bi-database"></i><i class="fl f5 bi bi-code-slash"></i><small>WELCOME TO MY</small><h2>Port<em>ofolio</em></h2><div class="ld-bar"><span></span></div></div>
+<button id="toTop" class="fab" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></button>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home"><span class="logo">IW</span>Imam Wafi</a>
+    <button id="themeToggle" class="theme-btn ms-auto ms-lg-2 me-2 me-lg-0 order-lg-last" type="button" aria-label="Ganti tema terang atau gelap"><i class="bi bi-sun-fill i-sun"></i><i class="bi bi-moon-stars-fill i-moon"></i></button>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- HOME / HERO -->
+<section id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 order-2 order-lg-1">
+        <p class="hello anim" style="--d:.1s"><i class="dot"></i>HELLO, I'M</p>
+        <h1 class="anim" style="--d:.25s">IMAM<br><span class="outline">WAFI</span></h1>
+        <p class="role anim" style="--d:.4s">Information Systems Student | <span class="text-acc">Future Developer</span></p>
+        <p class="lead-text anim" style="--d:.5s">Saya tertarik pada teknologi, pengembangan website, dan sistem informasi. Saya senang belajar membangun solusi digital yang rapi, berguna, dan mudah digunakan.</p>
+        <div class="chips anim" style="--d:.58s"><span><i class="bi bi-mortarboard"></i>Sistem Informasi</span><span><i class="bi bi-people"></i>Kelas 05SISP003</span><span><i class="bi bi-code-slash"></i>Open to learn</span></div>
+        <div class="d-flex flex-wrap gap-3 anim" style="--d:.7s">
+          <a href="#projects" class="btn btn-acc"><i class="bi bi-grid-1x2 me-2"></i>View My Projects</a>
+          <a href="#contact" class="btn btn-ol"><i class="bi bi-envelope me-2"></i>Contact Me</a>
+        </div>
+      </div>
+      <div class="col-lg-5 order-1 order-lg-2">
+        <div class="id-wrap anim" id="lanyard" style="--d:.3s">
+          <svg class="strap-svg" aria-hidden="true"><path class="s1"/><path class="s2"/></svg>
+          <div class="id-card" id="idCard" tabindex="0" aria-label="Kartu ID, tarik atau tekan tombol panah untuk mengayun">
+            <span class="clip"></span>
+            <div class="id-top"><i></i><b>IW</b><small>INFORMATION SYSTEMS</small></div>
+            <img src="profile.jpg" alt="Foto Imam Wafi Li Barri">
+            <div class="id-name">IMAM<br>WAFI</div>
+            <div class="id-foot"><span>05SISP003</span><span>@imamtelat</span></div>
+          </div>
+          <p class="drag-hint"><i class="bi bi-hand-index-thumb"></i> Tarik dan ayunkan kartunya</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec alt">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-7 reveal">
+        <h2 class="sec-title">Tentang <span>Saya</span></h2>
+        <p class="sub">Transforming ideas into digital experiences</p>
+        <p class="muted">Saya <strong>Imam Wafi Li Barri</strong>, mahasiswa Sistem Informasi kelas 05SISP003. Saya tertarik pada dunia teknologi, mulai dari pemrograman dan pengembangan website sampai pengelolaan sistem informasi.</p>
+        <p class="muted">Saat ini saya terus belajar membuat tampilan yang rapi dan sistem yang berguna, serta memahami bagaimana data dikelola agar membantu orang mengambil keputusan.</p>
+        <div class="chips mt-3 mb-4"><span><i class="bi bi-check2"></i>clean interfaces</span><span><i class="bi bi-check2"></i>learning by building</span><span><i class="bi bi-check2"></i>thoughtful details</span></div>
+        <h3 class="h3 mt-4 mb-3">Perjalanan <span class="text-acc">Pendidikan</span></h3>
+        <div class="edu">
+          <div class="card-x edu-item"><small>01 / EDUCATION / NOW</small><h4>Mahasiswa Sistem Informasi</h4><p class="muted mb-0">Pendidikan saat ini</p></div>
+          <div class="card-x edu-item shift"><small>02 / CLASS</small><h4>Kelas 05SISP003</h4><p class="muted mb-0">Kelas perkuliahan saat ini</p></div>
+        </div>
+      </div>
+      <div class="col-lg-5 reveal">
+        <div class="card-x p-4 text-center">
+          <div class="ring" tabindex="0" role="button" aria-label="Ganti foto"><div class="flip"><img src="profile.jpg" alt="Foto Imam Wafi Li Barri" class="avatar"><img src="profile-2.jpg" alt="Foto lain Imam Wafi Li Barri" class="avatar back"></div><span class="avail"></span></div>
+          <h3 class="h5 mt-3 mb-3">Imam Wafi Li Barri</h3>
+          <ul class="info text-start">
+            <li><i class="bi bi-mortarboard"></i> Sistem Informasi</li>
+            <li><i class="bi bi-people"></i> Kelas 05SISP003</li>
+            <li><i class="bi bi-envelope"></i> imamwafilibarri@gmail.com</li>
+            <li><i class="bi bi-instagram"></i> @imamtelat</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS: ubah data-level (1-5) untuk mengatur indikator -->
+<section id="skills" class="sec">
+  <div class="container">
+    <h2 class="sec-title reveal">Kemampuan <span>Saya</span></h2>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x skill p-4" data-level="4"><i class="bi bi-filetype-html"></i><h3>HTML</h3><div class="dots"></div></div></div>
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x skill p-4" data-level="4"><i class="bi bi-filetype-css"></i><h3>CSS</h3><div class="dots"></div></div></div>
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x skill p-4" data-level="3"><i class="bi bi-filetype-js"></i><h3>JavaScript</h3><div class="dots"></div></div></div>
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x skill p-4" data-level="3"><i class="bi bi-vector-pen"></i><h3>UI/UX Design</h3><div class="dots"></div></div></div>
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x skill p-4" data-level="3"><i class="bi bi-window-sidebar"></i><h3>Web Development</h3><div class="dots"></div></div></div>
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x skill p-4" data-level="3"><i class="bi bi-database"></i><h3>Database Management</h3><div class="dots"></div></div></div>
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x skill p-4" data-level="4"><i class="bi bi-file-earmark-word"></i><h3>Microsoft Office</h3><div class="dots"></div></div></div>
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x skill p-4" data-level="4"><i class="bi bi-puzzle"></i><h3>Problem Solving</h3><div class="dots"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS (kartu dibuat dari data di script.js) -->
+<section id="projects" class="sec alt">
+  <div class="container">
+    <h2 class="sec-title reveal">Project <span>Pilihan Karya Saya</span></h2>
+    <p class="muted reveal mb-5">Lima proyek contoh untuk keperluan tugas kuliah. Semuanya konsep, bukan proyek klien.</p>
+    <div class="row g-4" id="projectGrid"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec">
+  <div class="container">
+    <h2 class="sec-title reveal">Buka <span>percakapan.</span></h2>
+    <div class="row g-5">
+      <div class="col-lg-5 reveal">
+        <p class="muted">Punya pertanyaan atau ingin berdiskusi? Hubungi saya lewat email atau Instagram.</p>
+        <a class="card-x contact-link" href="mailto:imamwafilibarri@gmail.com"><i class="bi bi-envelope-fill"></i><span>Email<small>imamwafilibarri@gmail.com</small></span></a>
+        <a class="card-x contact-link" href="https://instagram.com/imamtelat" target="_blank" rel="noopener"><i class="bi bi-instagram"></i><span>Instagram<small>@imamtelat</small></span></a>
+      </div>
+      <div class="col-lg-7 reveal">
+        <form id="contactForm" class="card-x p-4" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="name" class="form-label">Nama</label><input id="name" class="form-control" type="text" autocomplete="name"><div class="invalid-feedback"></div></div>
+            <div class="col-md-6"><label for="email" class="form-label">Email</label><input id="email" class="form-control" type="email" autocomplete="email"><div class="invalid-feedback"></div></div>
+            <div class="col-12"><label for="subject" class="form-label">Subjek</label><input id="subject" class="form-control" type="text"><div class="invalid-feedback"></div></div>
+            <div class="col-12"><label for="message" class="form-label">Pesan</label><textarea id="message" class="form-control" rows="5"></textarea><div class="invalid-feedback"></div></div>
+            <div class="col-12"><button type="submit" class="btn btn-acc"><i class="bi bi-send me-2"></i>Send Message</button></div>
+            <div class="col-12"><div id="formStatus" class="alert d-none mb-0" role="status"></div></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- PROJECT DETAIL MODAL -->
+<div class="modal fade" id="projModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content card-x">
+      <div class="modal-header border-0"><h2 class="modal-title h4" id="pmTitle"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+      <div class="modal-body pt-0">
+        <img id="pmImg" class="w-100 rounded-3 mb-3" alt="">
+        <span class="cat" id="pmCat"></span>
+        <p class="muted mt-3" id="pmDesc"></p>
+        <p class="small muted mb-0">Catatan: ini proyek contoh untuk tugas kuliah dan belum digunakan oleh klien.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-md-4"><strong>Imam Wafi Li Barri</strong><p class="muted small mb-0">Mahasiswa Sistem Informasi</p></div>
+      <div class="col-md-4"><div class="d-flex flex-wrap gap-3 justify-content-md-center foot-nav">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div>
+      <div class="col-md-4 text-md-end"><a href="https://instagram.com/imamtelat" target="_blank" rel="noopener" class="muted me-3"><i class="bi bi-instagram"></i> @imamtelat</a><a href="mailto:imamwafilibarri@gmail.com" class="muted"><i class="bi bi-envelope"></i> Email</a></div>
+    </div>
+    <hr>
+    <div class="d-flex flex-wrap justify-content-between gap-2 small muted">
+      <span>&copy; <span id="year"></span> Imam Wafi Li Barri. All rights reserved.</span>
+      <span>Designed &amp; Developed by Imam Wafi</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
